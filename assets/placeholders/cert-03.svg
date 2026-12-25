@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 780" width="1120" height="780">
+  <defs>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBF7"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <radialGradient id="sealGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1120" height="780" rx="18" fill="url(#paper)"/>
+  <!-- Double ornate border -->
+  <rect x="32" y="32" width="1056" height="716" rx="10" fill="none" stroke="#1D4ED8" stroke-width="3.5" opacity="0.85"/>
+  <rect x="46" y="46" width="1028" height="688" rx="6" fill="none" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="8 5" opacity="0.6"/>
+  <!-- Corner accents -->
+  <circle cx="58" cy="58" r="6" fill="#1D4ED8"/>
+  <circle cx="1062" cy="58" r="6" fill="#1D4ED8"/>
+  <circle cx="58" cy="722" r="6" fill="#1D4ED8"/>
+  <circle cx="1062" cy="722" r="6" fill="#1D4ED8"/>
+
+  <!-- Header -->
+  <text x="560" y="132" text-anchor="middle" fill="#1D4ED8" font-family="ui-monospace, monospace" font-size="16" font-weight="800" letter-spacing="5">CERTIFICATE OF ACHIEVEMENT · SAMPLE</text>
+  <text x="560" y="196" text-anchor="middle" fill="#1E293B" font-family="PingFang SC, Microsoft YaHei, serif" font-size="44" font-weight="900">荣 誉 证 书（示例图）</text>
+  <line x1="360" y1="226" x2="760" y2="226" stroke="#1D4ED8" stroke-width="2" opacity="0.65"/>
+
+  <!-- Body -->
+  <text x="560" y="294" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22">兹 证 明  <tspan fill="#0F172A" font-weight="800">你的姓名 / YOUR NAME</tspan>  在</text>
+  <text x="560" y="362" text-anchor="middle" fill="#0F172A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="800">202X–202X 学年综合测评与学术卓越表彰</text>
+  <text x="560" y="424" text-anchor="middle" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22">中表现优异，特授予</text>
+
+  <!-- Award ribbon -->
+  <rect x="350" y="454" width="420" height="66" rx="33" fill="#1D4ED8" opacity="0.14" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="560" y="497" text-anchor="middle" fill="#1D4ED8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="900">校级特等奖学金 · 示例</text>
+
+  <!-- Footer metadata -->
+  <text x="120" y="628" fill="#64748B" font-family="ui-monospace, monospace" font-size="16" font-weight="700">CERT NO: CERT-2026-0003</text>
+  <text x="120" y="658" fill="#64748B" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16">替换为你的高清证书扫描件（建议 JPG / WebP）</text>
+
+  <text x="1000" y="628" text-anchor="end" fill="#1E293B" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700">示例大学教务处</text>
+  <text x="1000" y="658" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="16">2026-05</text>
+
+  <!-- Official style seal -->
+  <circle cx="885" cy="596" r="68" fill="url(#sealGlow)"/>
+  <circle cx="885" cy="596" r="52" fill="none" stroke="#1D4ED8" stroke-width="3" opacity="0.55"/>
+  <circle cx="885" cy="596" r="44" fill="none" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.55"/>
+  <text x="885" y="602" text-anchor="middle" fill="#1D4ED8" font-family="ui-monospace, monospace" font-size="14" font-weight="900" opacity="0.72">SAMPLE</text>
+</svg>

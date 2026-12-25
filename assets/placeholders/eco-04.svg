@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1120"/>
+      <stop offset="100%" stop-color="#17243A"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="22%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#F5C451" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F5C451" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="82%" cy="76%" r="58%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5C451" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.85"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect width="1280" height="720" fill="url(#glowA)"/>
+  <rect width="1280" height="720" fill="url(#glowB)"/>
+
+  <!-- Subtle architectural frame -->
+  <rect x="34" y="34" width="1212" height="652" rx="22" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+
+  <!-- Custom visual motif -->
+  
+  <g>
+    <rect x="700" y="116" width="140" height="190" rx="14" fill="rgba(245,196,81,0.12)" stroke="rgba(245,196,81,0.65)" stroke-width="1.8"/>
+    <rect x="870" y="96" width="160" height="225" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.28)" stroke-width="1.8"/>
+    <rect x="1060" y="130" width="130" height="176" rx="14" fill="rgba(52,211,153,0.10)" stroke="rgba(52,211,153,0.55)" stroke-width="1.8"/>
+    <circle cx="950" cy="186" r="42" fill="none" stroke="#F5C451" stroke-width="2.5"/>
+    <circle cx="950" cy="186" r="18" fill="#F5C451" opacity="0.8"/>
+    <path d="M 110 380 C 310 260, 490 420, 720 310 C 890 230, 1020 350, 1180 280" fill="none" stroke="url(#strokeGrad)" stroke-width="3.2"/>
+    <path d="M 110 412 C 330 296, 510 450, 740 342 C 910 264, 1030 378, 1180 312" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.6"/>
+  </g>
+
+
+  <!-- Top-left pill -->
+  <rect x="64" y="64" width="290" height="36" rx="18" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <circle cx="88" cy="82" r="5" fill="#F5C451"/>
+  <text x="104" y="87" fill="#E4E4EA" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.6">ECOSYSTEM 04</text>
+
+  <!-- Center glass plaque -->
+  <rect x="64" y="478" width="660" height="148" rx="18" fill="rgba(8,11,20,0.60)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <line x1="88" y1="478" x2="280" y2="478" stroke="url(#strokeGrad)" stroke-width="2.5"/>
+  <text x="92" y="532" fill="#FAFAFA" font-family="PingFang SC, Microsoft YaHei, Inter, sans-serif" font-size="36" font-weight="800">图形着色器与实验作品 B</text>
+  <text x="92" y="570" fill="#B8C0D6" font-family="PingFang SC, Microsoft YaHei, Inter, sans-serif" font-size="18" font-weight="500">程序化场景、数据艺术或实时渲染作品占位</text>
+  <text x="92" y="604" fill="#F5C451" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">16:9 PLACEHOLDER · REPLACE WITH YOUR SCREENSHOT</text>
+</svg>

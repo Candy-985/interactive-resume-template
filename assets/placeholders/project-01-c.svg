@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08101C"/>
+      <stop offset="100%" stop-color="#131C33"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="22%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="82%" cy="76%" r="58%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.85"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect width="1280" height="720" fill="url(#glowA)"/>
+  <rect width="1280" height="720" fill="url(#glowB)"/>
+
+  <!-- Subtle architectural frame -->
+  <rect x="34" y="34" width="1212" height="652" rx="22" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+
+  <!-- Custom visual motif -->
+  
+  <g>
+    <rect x="640" y="120" width="540" height="290" rx="18" fill="rgba(10,15,28,0.72)" stroke="rgba(255,255,255,0.16)" stroke-width="1.4"/>
+    <text x="670" y="160" fill="#34D399" font-family="ui-monospace, monospace" font-size="14" font-weight="700">FRAME TELEMETRY · 120 FPS LOCKED</text>
+    <polyline points="670,340 730,310 790,322 850,248 910,262 970,210 1030,224 1090,186 1150,196" fill="none" stroke="url(#strokeGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="850" cy="248" r="6" fill="#F5C451"/>
+    <circle cx="1090" cy="186" r="7" fill="#34D399"/>
+    <rect x="670" y="366" width="120" height="16" rx="8" fill="rgba(52,211,153,0.22)"/>
+    <rect x="810" y="366" width="150" height="16" rx="8" fill="rgba(245,196,81,0.22)"/>
+    <rect x="980" y="366" width="110" height="16" rx="8" fill="rgba(96,165,250,0.22)"/>
+  </g>
+
+
+  <!-- Top-left pill -->
+  <rect x="64" y="64" width="290" height="36" rx="18" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <circle cx="88" cy="82" r="5" fill="#60A5FA"/>
+  <text x="104" y="87" fill="#E4E4EA" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.6">FLAGSHIP 01 · VIEW C</text>
+
+  <!-- Center glass plaque -->
+  <rect x="64" y="478" width="660" height="148" rx="18" fill="rgba(8,11,20,0.60)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <line x1="88" y1="478" x2="280" y2="478" stroke="url(#strokeGrad)" stroke-width="2.5"/>
+  <text x="92" y="532" fill="#FAFAFA" font-family="PingFang SC, Microsoft YaHei, Inter, sans-serif" font-size="36" font-weight="800">性能监控 · 基准与压测数据</text>
+  <text x="92" y="570" fill="#B8C0D6" font-family="PingFang SC, Microsoft YaHei, Inter, sans-serif" font-size="18" font-weight="500">展示实测性能曲线、质量看板或压测结果截图</text>
+  <text x="92" y="604" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">16:9 PLACEHOLDER · REPLACE WITH YOUR SCREENSHOT</text>
+</svg>
